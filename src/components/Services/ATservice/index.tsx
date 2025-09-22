@@ -71,23 +71,15 @@ const ATService = () => {
           images={[
             {
               img: "/ATMyths8.png",
-              rows: 1,
-              cols: 1,
             },
             {
               img: "/2 Newton Rd, Newton (Small) 1.png",
-              rows: 1,
-              cols: 1,
             },
             {
               img: "/IMG_5854 1.png",
-              rows: 1,
-              cols: 1,
             },
             {
               img: "/ATMyths7.png",
-              rows: 1,
-              cols: 1,
             },
           ]}
         />
@@ -137,8 +129,6 @@ const ATService = () => {
           images={[
             {
               img: "/Group 181 (1).png",
-              cols: 4,
-              rows: 2,
             },
           ]}
         />
@@ -167,13 +157,9 @@ const ATService = () => {
           images={[
             {
               img: "/ATMyths3 1.png",
-              cols: 1,
-              rows: 2,
             },
             {
               img: "/Postcards 1 (1).png",
-              cols: 3,
-              rows: 2,
             },
           ]}
         />

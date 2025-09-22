@@ -63,9 +63,7 @@ const WellingtonService = () => {
               </p>
             </div>
           }
-          images={[
-            { img: "/398867eaef4c7d5635ec00e5ad6135f54cadb367.png", cols: 4 },
-          ]}
+          images={[{ img: "/IMG_1548 1.png", cols: 4 }]}
         />
         <ArticleCard
           title={<p>Communication strategy</p>}
@@ -88,9 +86,7 @@ const WellingtonService = () => {
               </div>
             </div>
           }
-          images={[
-            { img: "/36f7f372c93d7fbd65d28c9344d2d7bb4005922f.png", cols: 4 },
-          ]}
+          images={[{ img: "/Social 1.png", cols: 4 }]}
         />
         <ArticleCard
           title={<p>Our approach</p>}
@@ -142,21 +138,22 @@ const WellingtonService = () => {
               </div>
             </div>
           }
+          aspect="aspect-[16/9]"
           images={[
             {
-              img: "/88e8bb58354384e2eed819f99cbc6357483d56db.jpg",
-              cols: 1,
-              rows: 2,
+              img: "/18517 LGWM - Digital Billboards 480x960px - Teal 1 (1).png",
+              // cols: 1,
+              // rows: 2,
             },
             {
-              img: "/fd95c3ab9687cd5bd44537bbe6d6099b2fb4e7d4.jpg",
-              cols: 1,
-              rows: 2,
+              img: "/IMG_1553 1.png",
+              // cols: 2,
+              // rows: 2,
             },
             {
-              img: "/88f8f0cbf67987fed90301640157ab383cd1025b.png",
-              cols: 2,
-              rows: 2,
+              img: "/IMG_1551 1.png",
+              // cols: 2,
+              // rows: 2,
             },
           ]}
         />

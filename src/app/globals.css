@@ -30,6 +30,7 @@
 
 body {
   font-family: "Avenir", sans-serif;
+  font-weight: 350;
 }
 .font-lora {
   font-family: var(--font-lora-sans), serif;
@@ -55,4 +56,22 @@ body {
   .video-height {
     height: 565px;
   }
+}
+
+.parallax-container {
+  overflow: hidden;
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+
+.parallax-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 120%; /* to hơn 1 chút để khi translate không hở */
+  object-fit: cover;
+  transform: translateY(0);
+  will-change: transform;
 }

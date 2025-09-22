@@ -1,6 +1,6 @@
 import Banner from "@/components/BannerWithContent.tsx";
 import ArticleCard from "@/components/ArticleCard";
-const TeKawanatanga = () => {
+const TeKawanatangaService = () => {
   return (
     <div>
       <Banner
@@ -154,4 +154,4 @@ const TeKawanatanga = () => {
   );
 };
 
-export default TeKawanatanga;
+export default TeKawanatangaService;

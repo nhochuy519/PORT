@@ -28,7 +28,7 @@ const About = () => {
               basis
             </p>
           }
-          images={[{ img: "/about.jpg", cols: 4 }]}
+          images={[{ img: "/about.jpg" }]}
         />
 
         <ArticleCard
@@ -108,7 +108,7 @@ const About = () => {
               </div>
             </div>
           }
-          images={[{ img: "/about2.jpg", cols: 4 }]}
+          images={[{ img: "/about2.jpg" }]}
         />
         <ArticleCard
           title={<p>Our relationships</p>}
@@ -121,7 +121,7 @@ const About = () => {
               basis
             </p>
           }
-          images={[{ img: "/Group243.png", cols: 4 }]}
+          images={[{ img: "/Group 243 (1).png" }]}
         />
       </div>
     </div>

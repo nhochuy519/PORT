@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Layout from "@/components/Layout";
+import ParallaxWrapper from "@/components/ParallaxProvider";
 // const geistSans = Geist({
 //   variable: "--font-geist-sans",
 //   subsets: ["latin"],
@@ -35,10 +36,12 @@ export default function RootLayout({
     <html lang="en">
       <body className={` ${lora.variable} antialiased`}>
         <div className="overflow-hidden">
-          {" "}
-          <Header />
-          {children}
-          <Footer />
+          <ParallaxWrapper>
+            {" "}
+            <Header />
+            {children}
+            <Footer />
+          </ParallaxWrapper>
         </div>
       </body>
     </html>
