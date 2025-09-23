@@ -9,7 +9,7 @@ const Header = () => {
     `}
     >
       <div
-        className={`flex  items-center  max-w-screen-xl  justify-between w-full   `}
+        className={`flex  items-center  max-w-[80.5rem]  justify-between w-full   `}
       >
         <Link
           href={"/"}

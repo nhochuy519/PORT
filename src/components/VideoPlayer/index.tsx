@@ -1,6 +1,6 @@
 const Video = ({ pathVideo }: { pathVideo?: string }) => {
   return (
-    <div className="w-full relative w-full h-[800px] video-height [@media(max-width:430px)]:h-[565px] ">
+    <div className="w-full relative w-full 2xl:h-screen h-[800px] video-height [@media(max-width:430px)]:h-[565px] ">
       <video
         className="w-full h-full object-cover  "
         autoPlay

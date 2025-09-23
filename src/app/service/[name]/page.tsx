@@ -14,7 +14,7 @@ const ServiceDetail = () => {
   console.log(params.name);
   return (
     <div>
-      <WellingtonService />
+      <KiwiService />
     </div>
   );
 };

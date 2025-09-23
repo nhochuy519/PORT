@@ -34,7 +34,7 @@ const Banner = ({
       <Video pathVideo={videoUrl} />
 
       <div className="absolute bottom-0 left-0 right-0 top-0 z-30 text-white 2xl:px-0 px-4 title-video flex items-center justify-center">
-        <div className="h-full max-w-screen-xl w-full flex flex-col justify-between">
+        <div className="h-full max-w-[80.5rem] w-full flex flex-col justify-between">
           <div>
             {brand && (
               <div className="mt-[8.125rem] flex items-center justify-between cursor-pointer">
