@@ -3,7 +3,7 @@ import Link from "next/link";
 const Footer = () => {
   return (
     <footer className="  w-full h-fit  bg-[var(--black)] lg:py-19 px-18 pt-15 pb-17 footer ">
-      <div className="max-w-[80.5rem] mx-auto w-full   text-white">
+      <div className="max-w-[80.5rem] mx-auto w-full   text-white px-4">
         <div>
           <p className="md:text-3xl text-xl">CONNECT WITH US</p>
           <p className="md:text-xl text-sm md:mt-4 mt-[7px] ">
