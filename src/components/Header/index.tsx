@@ -5,11 +5,11 @@ const Header = () => {
   return (
     <header
       className={` w-full flex justify-center    fixed top-0 z-50   bg-[var(--nav-color)] text-[var(--white)]  items-center 
-      2xl:px-0 px-4 md:h-[6.25rem] h-15
+       md:h-[6.25rem] h-15
     `}
     >
       <div
-        className={`flex  items-center  max-w-[80.5rem]  justify-between w-full   `}
+        className={`flex  items-center  max-w-[80.5rem]  justify-between w-full  px-4  `}
       >
         <Link
           href={"/"}

@@ -22,8 +22,8 @@ const Contact = () => {
               className="cover"
             />
           </div>
-          <div className=" max-w-screen-sm ml-auto mt-15 xl:pl-0 pl-16 ">
-            <div className="max-w-[310px]">
+          <div className=" max-w-[39.9rem] ml-auto mt-15   ">
+            <div className=" pl-4">
               <h3 className="text-2xl">Auckland</h3>
               <p>Level 1</p>
               <div className="mt-8 ">
@@ -47,7 +47,7 @@ const Contact = () => {
               className="cover"
             />
           </div>
-          <div className=" mt-15 xl:pl-0 pl-16">
+          <div className=" mt-15 xl:pl-0 pl-4">
             <h3 className="text-2xl">Auckland</h3>
             <p>Level 3</p>
             <div className="mt-8">
