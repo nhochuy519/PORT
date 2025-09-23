@@ -23,11 +23,11 @@ const SideMenu = () => {
         <Image alt="menu" src={"/menu.png"} width={22} height={16} />
       </div>
       {menu && (
-        <div className="absolute top-10 right-0 w-[9rem] bg-black py-3.5 px-7 flex flex-col gap-[0.6875rem] cursor-pointer">
+        <div className="absolute top-10 w-[9.0625rem] right-0  bg-black pt-3.5 py-[1.5625rem] h-[10rem] px-7 flex flex-col gap-[0.6875rem] cursor-pointer">
           <Link href={"/"}>
-            <div className="flex justify-between items-center   ">
+            <div className="flex justify-between  min-w-[6rem] w-full  ">
               <span onClick={() => setMenu((prev) => !prev)}>Home</span>
-              <IoClose className="text-xl" onClick={handleClose} />
+              <IoClose className="text-2xl" onClick={handleClose} />
             </div>
           </Link>
 

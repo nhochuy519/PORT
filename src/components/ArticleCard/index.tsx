@@ -63,7 +63,7 @@ const ArticleCard = ({
   if (!isMounted) {
     return (
       <div className="w-full mt-[6.875rem]">
-        <div className="max-w-screen-xl w-full mx-auto lg:flex ld:mb-[3.8125rem] mb-[2.75rem] px-4 gap-[2.5rem]">
+        <div className="max-w-[80.5rem] w-full mx-auto lg:flex ld:mb-[3.8125rem] mb-[2.75rem] px-4 gap-[2.5rem]">
           {/* Skeleton loading hoặc nội dung cơ bản */}
           <div className="basis-1/3 mb-[1.125rem]">
             <h3 className="lg:text-[2.125rem] text-[1.75rem]">
@@ -80,7 +80,7 @@ const ArticleCard = ({
 
   return (
     <div className="w-full mt-[6.875rem]">
-      <div className="max-w-screen-xl w-full mx-auto lg:flex ld:mb-[3.8125rem] mb-[2.75rem] px-4 gap-[2.5rem]">
+      <div className="max-w-[80.5rem] w-full mx-auto lg:flex ld:mb-[3.8125rem] mb-[2.75rem] px-4 gap-[2.5rem]">
         <div className="basis-1/3 mb-[1.125rem]">
           <h3 className="lg:text-[2.125rem] text-[1.75rem]">{title || ""}</h3>
         </div>
@@ -95,7 +95,7 @@ const ArticleCard = ({
       </div>
 
       <div className="relative w-full h-fit  overflow-hidden ">
-        <Parallax translateY={[-5, 5]} scale={[1, 1.05]} speed={-20}>
+        <Parallax translateY={[-5, 5]} scale={[1.1, 1]} speed={-20}>
           <div className={`flex w-full flex-wrap ${aspect}`}>
             {images.map((item, index) => (
               <Image
@@ -104,7 +104,7 @@ const ArticleCard = ({
                 alt=""
                 width={1200}
                 height={800}
-                className={`object-cover h-auto   ${
+                className={`md:object-cover object-contain h-auto   ${
                   images.length > 1 ? "flex-1" : "w-full"
                 }`}
               />
@@ -127,10 +127,7 @@ const ArticleCard = ({
 
                 <div className="text-white">
                   {services.map((item, index) => (
-                    <p
-                      key={index}
-                      className="text-[clamp(5px,1vw,24px)] leading-[clamp(5px,2vw,24px)]"
-                    >
+                    <p key={index} className="text-[clamp(5px,1vw,24px)]">
                       {item}
                     </p>
                   ))}

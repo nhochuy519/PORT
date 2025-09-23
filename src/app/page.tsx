@@ -15,7 +15,7 @@ export default function Home() {
         videoUrl=""
       />
       <div className="w-full  ">
-        <div className="max-w-screen-xl mx-auto  w-full px-0   ">
+        <div className="max-w-[80.5rem] mx-auto  w-full px-0   ">
           <div className="font-lora max-w-[613px] text-2xl mt-26 mb-15">
             <h3 className=" md:text-2xl text-lg md:text-left text-center  px-6 sm:px-4 ">
               At PORT, we create, plan, manage, and measure brand strategy and
